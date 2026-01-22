@@ -4,7 +4,7 @@ DisCO Connect
 
 Plataforma Digital para Organizações Cooperativas Distribuídas
 
-# 0. PARA QUEM É ESTE PROJETO?
+## 0. PARA QUEM É ESTE PROJETO?
 
 Este projeto foi escrito para:
 Pessoas que participam ou querem criar cooperativas, coletivos ou organizações autogeridas
@@ -14,8 +14,8 @@ Pessoas curiosas que não conhecem o conceito de DisCO, mas querem entender a pr
 
 Não é necessário conhecimento prévio sobre DisCO, cooperativismo avançado ou teoria econômica para compreender esta documentação.
 
-# 0.1. O PROBLEMA REAL QUE ESTE PROJETO TENTA RESOLVER
-# 0.1.1 O problema das organizações cooperativas hoje
+### 0.1. O PROBLEMA REAL QUE ESTE PROJETO TENTA RESOLVER
+#### 0.1.1 O problema das organizações cooperativas hoje
 
 Organizações cooperativas, coletivos autogeridos e comunidades de trabalho distribuídas enfrentam um conjunto recorrente de problemas estruturais:
 
@@ -50,8 +50,8 @@ Isso gera desigualdade, ressentimento e burnout
 
 > O sistema econômico tradicional não foi feito para cooperativas, muito menos para organizações distribuídas, digitais e orientadas ao cuidado.
 
-# 0.2. DE ONDE VEM A IDEIA DE DisCO?
-# 0.2.1 O que é DisCO (Distributed Cooperative Organizations)?
+### 0.2. DE ONDE VEM A IDEIA DE DisCO?
+#### 0.2.1 O que é DisCO (Distributed Cooperative Organizations)?
 
 DisCO significa Distributed Cooperative Organization (Organização Cooperativa Distribuída).
 
@@ -68,7 +68,7 @@ Uma DisCO parte de um princípio simples:
 *Nem todo trabalho gera dinheiro imediatamente,*
 *mas todo trabalho necessário deve gerar valor.*
 
-# 0.2.2 Os três tipos de trabalho reconhecidos por uma DisCO
+#### 0.2.2 Os três tipos de trabalho reconhecidos por uma DisCO
 
 O modelo DisCO reconhece explicitamente três “streams” de trabalho:
 
@@ -93,7 +93,7 @@ O modelo DisCO reconhece explicitamente três “streams” de trabalho:
 
 A inovação central da DisCO é medir, tornar visível e valorizar os três.
 
-# 0.3. O QUE É O PROBLEMA ESPECÍFICO QUE O DisCO CONNECT ATACA?
+### 0.3. O QUE É O PROBLEMA ESPECÍFICO QUE O DisCO CONNECT ATACA?
 
 Mesmo existindo o modelo DisCO, na prática:
 
@@ -112,7 +112,7 @@ Isso gera:
 
 > O DisCO Connect existe para transformar o modelo DisCO em infraestrutura digital concreta.
 
-# 0.4. O QUE É O DisCO Connect, EM TERMOS SIMPLES?
+### 0.4. O QUE É O DisCO Connect, EM TERMOS SIMPLES?
 
 DisCO Connect é uma plataforma digital (web e mobile) que ajuda cooperativas e coletivos a:
 
@@ -127,38 +127,38 @@ Pode ser entendido como:
 
 *"Um sistema operacional para cooperativas distribuídas."*
 
-# 0.5. EM QUE TEORIAS O PROJETO SE BASEIA?
-# 0.5.1 Economia Feminista
+### 0.5. EM QUE TEORIAS O PROJETO SE BASEIA?
+#### 0.5.1 Economia Feminista
 
 - Reconhece que care work é trabalho
 - Critica a invisibilização histórica do cuidado
 - Inspira métricas que não são apenas financeiras
 
-# 0.5.2 Economia dos Commons
+#### 0.5.2 Economia dos Commons
 
 - Bens compartilhados além do mercado e do Estado
 - Licenças como Peer Production License
 - Valor social e econômico coexistem
 
-# 0.5.3 Cooperativismo e Autogestão
+#### 0.5.3 Cooperativismo e Autogestão
 
 - Propriedade coletiva
 - Governança democrática
 - Distribuição justa de resultados
 
-# 0.5.4 Sociocracia e Governança Distribuída
+#### 0.5.4 Sociocracia e Governança Distribuída
 
 - Decisões por consentimento
 - Autonomia de círculos
 - Transparência e accountability
 
-# 0.5.5 Software Livre e Protocolos Abertos
+#### 0.5.5 Software Livre e Protocolos Abertos
 
 - Código aberto
 - Interoperabilidade
 - Não dependência de plataformas proprietárias
 
-# 0.6. QUAL É A SOLUÇÃO PROPOSTA?
+### 0.6. QUAL É A SOLUÇÃO PROPOSTA?
 
 O DisCO Connect implementa, em software, o conceito de Community Algorithmic Trust (CAT):
 
@@ -176,7 +176,7 @@ Ou seja:
 - Ferramentas explícitas de cuidado e bem-estar
 - Federação entre organizações, sem perda de autonomia
 
-# 0.7. PARA QUE TIPO DE ORGANIZAÇÃO ISSO FAZ SENTIDO?
+### 0.7. PARA QUE TIPO DE ORGANIZAÇÃO ISSO FAZ SENTIDO?
 
 - Cooperativas digitais
 - Coletivos de tradução, design, tecnologia
@@ -186,7 +186,7 @@ Ou seja:
 
 Organizações distribuídas internacionalmente
 
-# 0.8. O QUE ESTE PROJETO NÃO É
+### 0.8. O QUE ESTE PROJETO NÃO É
 
 - Não é uma plataforma de produtividade tradicional
 - Não é apenas um sistema de time tracking
@@ -195,7 +195,7 @@ Organizações distribuídas internacionalmente
 
 > É uma **infraestrutura política, econômica e técnica.**
 
-# 0.9. COMO LER O RESTO DA DOCUMENTAÇÃO
+### 0.9. COMO LER O RESTO DA DOCUMENTAÇÃO
 
 - **Requisitos Funcionais**: descrevem o que o sistema faz
 - **Módulos**: representam áreas da vida organizacional
