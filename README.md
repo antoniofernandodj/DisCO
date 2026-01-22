@@ -1,5 +1,207 @@
 # Projeto: DisCO Connect - Plataforma para Organizações Cooperativas Distribuídas
 
+DisCO Connect
+
+Plataforma Digital para Organizações Cooperativas Distribuídas
+
+# 0. PARA QUEM É ESTE PROJETO?
+
+Este projeto foi escrito para:
+Pessoas que participam ou querem criar cooperativas, coletivos ou organizações autogeridas
+Desenvolvedores e designers interessados em tecnologia para impacto social
+Pesquisadores de economia solidária, commons, economia feminista ou governança distribuída
+Pessoas curiosas que não conhecem o conceito de DisCO, mas querem entender a proposta
+
+Não é necessário conhecimento prévio sobre DisCO, cooperativismo avançado ou teoria econômica para compreender esta documentação.
+
+# 0.1. O PROBLEMA REAL QUE ESTE PROJETO TENTA RESOLVER
+# 0.1.1 O problema das organizações cooperativas hoje
+
+Organizações cooperativas, coletivos autogeridos e comunidades de trabalho distribuídas enfrentam um conjunto recorrente de problemas estruturais:
+
+1. Muito trabalho essencial não é pago nem reconhecido
+- Facilitação de reuniões
+- Organização interna
+- Cuidado emocional entre membros
+- Onboarding de novos participantes
+
+Esse trabalho é necessário para a organização existir, mas geralmente é invisível.
+
+2. Dificuldade de distribuir valor de forma justa
+- Quem trabalha em projetos pagos recebe
+- Quem mantém a organização funcionando muitas vezes não.
+
+Isso gera desigualdade, ressentimento e burnout
+
+3. Governança complexa e pouco transparente
+- Decisões tomadas por poucos
+- Falta de registros claros
+- Processos difíceis de acompanhar, especialmente em organizações distribuídas
+
+4. Escala e colaboração são difíceis
+- Cada coletivo cria suas próprias ferramentas
+- Pouca interoperabilidade entre organizações
+- Commons (conteúdos abertos, conhecimento, código) se perdem ou não são valorizados
+
+5. Alto risco de sobrecarga e burnout
+- Pessoas engajadas acabam fazendo “trabalho demais”
+- Falta de mecanismos para detectar desequilíbrios
+- O cuidado vira responsabilidade individual, não coletiva
+
+O sistema econômico tradicional não foi feito para cooperativas, muito menos para organizações distribuídas, digitais e orientadas ao cuidado.
+
+# 0.2. DE ONDE VEM A IDEIA DE DisCO?
+# 0.2.1 O que é DisCO (Distributed Cooperative Organizations)?
+
+DisCO significa Distributed Cooperative Organization (Organização Cooperativa Distribuída).
+
+É um modelo organizacional desenvolvido a partir de:
+
+- Cooperativismo
+- Economia dos commons
+- Economia feminista
+- Software livre e cultura digital
+- Governança distribuída (ex: sociocracia)
+
+Uma DisCO parte de um princípio simples:
+
+*Nem todo trabalho gera dinheiro imediatamente,*
+*mas todo trabalho necessário deve gerar valor.*
+
+# 0.2.2 Os três tipos de trabalho reconhecidos por uma DisCO
+
+O modelo DisCO reconhece explicitamente três “streams” de trabalho:
+
+1. Livelihood Work
+
+- Trabalho remunerado
+- Projetos para clientes
+- Gera receita financeira direta
+
+2. Love Work
+
+- Trabalho pro-bono ou para o commons
+- Produção de conhecimento, código, design, tradução aberta
+- Beneficia a sociedade e outras organizações
+
+3. Care Work
+
+- Trabalho reprodutivo e relacional
+- Cuidado entre pessoas
+- Manutenção da organização
+- Facilitação, escuta, mediação, comunicação
+
+A inovação central da DisCO é medir, tornar visível e valorizar os três.
+
+# 0.3. O QUE É O PROBLEMA ESPECÍFICO QUE O DisCO CONNECT ATACA?
+
+Mesmo existindo o modelo DisCO, na prática:
+
+- As organizações não têm ferramentas adequadas para implementá-lo
+- Tudo é feito com:
+
+  - Planilhas
+  - Ferramentas genéricas (Trello, Slack, Notion)
+  - Processos informais
+
+Isso gera:
+- Falta de rastreabilidade
+- Falta de transparência
+- Sobrecarga cognitiva
+- Dificuldade de escala
+
+> O DisCO Connect existe para transformar o modelo DisCO em infraestrutura digital concreta.
+
+# 0.4. O QUE É O DisCO Connect, EM TERMOS SIMPLES?
+
+DisCO Connect é uma plataforma digital (web e mobile) que ajuda cooperativas e coletivos a:
+
+- Registrar todo tipo de trabalho (inclusive o invisível)
+- Distribuir valor de forma justa e transparente
+- Tomar decisões coletivas sem centralizar poder
+- Cuidar das pessoas e da saúde organizacional
+- Conectar-se com outras cooperativas (federação)
+- Criar e compartilhar commons de forma sustentável
+
+Pode ser entendido como:
+
+*"Um sistema operacional para cooperativas distribuídas."*
+
+# 0.5. EM QUE TEORIAS O PROJETO SE BASEIA?
+# 0.5.1 Economia Feminista
+
+- Reconhece que care work é trabalho
+- Critica a invisibilização histórica do cuidado
+- Inspira métricas que não são apenas financeiras
+
+# 0.5.2 Economia dos Commons
+
+- Bens compartilhados além do mercado e do Estado
+- Licenças como Peer Production License
+- Valor social e econômico coexistem
+
+# 0.5.3 Cooperativismo e Autogestão
+
+- Propriedade coletiva
+- Governança democrática
+- Distribuição justa de resultados
+
+# 0.5.4 Sociocracia e Governança Distribuída
+
+- Decisões por consentimento
+- Autonomia de círculos
+- Transparência e accountability
+
+# 0.5.5 Software Livre e Protocolos Abertos
+
+- Código aberto
+- Interoperabilidade
+- Não dependência de plataformas proprietárias
+
+# 0.6. QUAL É A SOLUÇÃO PROPOSTA?
+
+O DisCO Connect implementa, em software, o conceito de Community Algorithmic Trust (CAT):
+
+Ou seja:
+
+- Regras claras
+- Fórmulas transparentes
+- Processos visíveis
+- Menos decisões arbitrárias
+- Mais confiança sistêmica
+- A plataforma oferece:
+- Value tracking dos três tipos de trabalho
+- Dashboards claros para indivíduos e organização
+- Governança cooperativa documentada
+- Ferramentas explícitas de cuidado e bem-estar
+- Federação entre organizações, sem perda de autonomia
+
+# 0.7. PARA QUE TIPO DE ORGANIZAÇÃO ISSO FAZ SENTIDO?
+
+- Cooperativas digitais
+- Coletivos de tradução, design, tecnologia
+- ONGs autogeridas
+- Comunidades de software livre
+- Redes de economia solidária
+
+Organizações distribuídas internacionalmente
+
+# 0.8. O QUE ESTE PROJETO NÃO É
+
+- Não é uma plataforma de produtividade tradicional
+- Não é apenas um sistema de time tracking
+- Não é uma startup orientada a extração de dados
+- Não é um marketplace exploratório
+
+> É uma **infraestrutura política, econômica e técnica.**
+
+# 0.9. COMO LER O RESTO DA DOCUMENTAÇÃO
+
+- **Requisitos Funcionais**: descrevem o que o sistema faz
+- **Módulos**: representam áreas da vida organizacional
+- **Requisitos Não Funcionais**: garantem ética, segurança e sustentabilidade
+- **Federação**: mostra como múltiplas DisCOs se conectam
+
 ## 1. VISÃO GERAL DO PROJETO
 
 ### 1.1 Contexto e Problema
