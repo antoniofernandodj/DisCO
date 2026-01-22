@@ -48,7 +48,7 @@ Isso gera desigualdade, ressentimento e burnout
 - Falta de mecanismos para detectar desequilíbrios
 - O cuidado vira responsabilidade individual, não coletiva
 
-O sistema econômico tradicional não foi feito para cooperativas, muito menos para organizações distribuídas, digitais e orientadas ao cuidado.
+> O sistema econômico tradicional não foi feito para cooperativas, muito menos para organizações distribuídas, digitais e orientadas ao cuidado.
 
 # 0.2. DE ONDE VEM A IDEIA DE DisCO?
 # 0.2.1 O que é DisCO (Distributed Cooperative Organizations)?
